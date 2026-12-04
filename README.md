@@ -12,12 +12,13 @@ A full-stack system that collects airfare data from Indian airlines and online t
 ## Screenshots
 <3-4 screenshots yahan daal>
 
-## Tech Stack
+### Tech Stack
 | Layer | Technologies |
 |---|---|
-| Frontend | TypeScript, <React/Next.js>, <chart library> |
+| Frontend | Next.js, React, TypeScript, Tailwind CSS, Framer Motion, d3-geo |
 | Backend | Node.js, Express, Drizzle ORM |
-| Data | AWS S3 (CSV ingestion), <PostgreSQL/MySQL> |
+| Database | Neon (serverless PostgreSQL) |
+| Data | AWS S3 (CSV ingestion), csv-parser |
 
 ## Architecture
 
