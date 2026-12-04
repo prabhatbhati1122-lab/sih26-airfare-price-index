@@ -6,11 +6,13 @@ A full-stack system that collects airfare data from Indian airlines and online t
 
 > The source code lives in a private team repository. This page summarizes the project and my role in it. Deployment was restricted under SIH guidelines, so a recorded demo is provided instead of a live link.
 
-## Demo
-- Demo video: <link, jab ban jaye>
-
 ## Screenshots
-<3-4 screenshots yahan daal>
+<img width="1600" height="1063" alt="image" src="https://github.com/user-attachments/assets/6712c2a4-4fb4-4118-b598-4197c9a6bcc7" />
+<img width="1600" height="1066" alt="image" src="https://github.com/user-attachments/assets/fcb0d19a-d68a-44d9-8cea-d6ece212d39f" />
+<img width="1600" height="1066" alt="image" src="https://github.com/user-attachments/assets/71907f03-a3c9-432e-8e3c-bdcdfbdbcee0" />
+<img width="1600" height="1048" alt="image" src="https://github.com/user-attachments/assets/c5b7e948-2dfa-482f-baab-0a1c1564aedf" />
+
+
 
 ### Tech Stack
 | Layer | Technologies |
@@ -37,7 +39,8 @@ flowchart LR
 - Price index computation service for airfare data
 - REST APIs for airfare, fare, index, route and source data
 - Dashboard with date filters and charts
-- <1-2 aur features>
+- Data provenance page: 6 OTA sources (EaseMyTrip, MakeMyTrip, Yatra, Cleartrip, Ixigo, Goibibo)
+- Ingestion pipeline processing airfare CSVs from S3 with validation and transformation
 
 ## My Contribution (Full-stack)
 
@@ -47,11 +50,15 @@ flowchart LR
 - Developed the fare and price index services
 - Contributed to the data ingestion pipeline: S3 CSV processing, validation, transformation and source mapping
 
-**Frontend** (built collaboratively with the team)
-- <tune kya banaya, 2-3 bullets>
+**Frontend** (Next.js, React, TypeScript, Tailwind CSS)
+- Built the Dashboard page: current APIx value with period-over-period change, and an interactive APIx trend chart with 7D / 30D / 90D range filters
+- Built the Route Analysis page: an India aviation network map (d3-geo) plotting airports and routes, with a sortable and searchable route table showing fare, APIx and % change
+- Built the Data Sources page: source-wise quote counts, routes covered and connection status, along with the pipeline flow (scraping to cleaning to normalization to APIx)
+- Integrated pages with backend REST APIs and added dark/light theming
 
 ## Team
 - Prabhat Bhati: Full-stack (backend APIs, database, services; frontend)
+- Harshit Agarwal
 - Saif
 - Anushka Goel
 - Ayush Vibhor
